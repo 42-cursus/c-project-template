@@ -6,7 +6,7 @@
 #    By: croy <croy@noreply42.invalid>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2023/01/10 13:33:54 by croy              #+#    #+#              #
-#    Updated: 2023/01/17 14:59:51 by croy             ###   ########lyon.fr    #
+#    Updated: 2023/01/17 15:47:52 by croy             ###   ########lyon.fr    #
 #                                                                              #
 # **************************************************************************** #
 
@@ -104,7 +104,7 @@ clean:
 	$(RM) $(OBJ)
 	$(RM) $(OBJ_DIR)
 	@$(MAKE) $@ -C $(LIBFT_DIR)
-	@echo -e "$(FG_RED)Clean:\t\t $(FG_WHITE)$(NAME) object files$(RESET) have been deleted."
+	@echo -e "$(FG_RED)Clean:\t\t $(FG_LIGHT_GRAY)$(ITALIC)$(NAME) object files$(RESET) have been deleted"
 
 fclean: clean
 	$(RM) $(NAME)
