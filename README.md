@@ -1,4 +1,4 @@
-# template
+# c-project-template
 
 > Starting point for new 42 C projects.
 
